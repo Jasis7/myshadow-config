@@ -1,0 +1,13 @@
+# Порты звонков — через VPN (иначе звонок с собеседником в РФ уйдёт в DIRECT по GEOIP,RU)
+# Основа: voice_ports.list из github.com/misha-tgshv/shadowrocket-configuration-file (2026-11-29). Правим здесь.
+# WhatsApp / Telegram / FaceTime — голос (STUN/TURN)
+DST-PORT,3478
+DST-PORT,3480
+DST-PORT,3484
+# WhatsApp — видео
+DST-PORT,5222
+# Telegram — голос и видео
+DST-PORT,596-599
+DST-PORT,1400
+# Google Meet
+DST-PORT,19302-19309
